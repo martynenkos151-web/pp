@@ -6,11 +6,11 @@ import csv
 import numpy as np
 
 SIZES = [200, 400, 800, 1200, 1600, 2000]   
-REPEATS = 3                                  # для чистоты эксперемента, возможно, следовало сделать больше, но мне так жалко ноут
-EXE_PATH = "./main.exe"                      # путь к скомпилированной C++ программе
-DATA_DIR = "data"                            # папка с исходными матрицами
-RESULTS_DIR = "results"                      # папка с результатами C++
-OUTPUT_DIR = "run_results"             # папка для CSV
+REPEATS = 3                                
+EXE_PATH = "./main.exe"             
+DATA_DIR = "data"                  
+RESULTS_DIR = "results"                    
+OUTPUT_DIR = "run_results"           
 
 
 
