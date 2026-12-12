@@ -1,0 +1,38 @@
+[
+  {
+    "mode": "random",
+    "NUM_THREADS": 24.0,
+    "TIME_SERIAL_MS": 391.4251,
+    "TIME_ISPC_MS": 149.1478,
+    "TIME_TASK_MS": 10.4182,
+    "TIME_AVX2_MS": 112.9886,
+    "SPEEDUP_ISPC": 2.6244,
+    "SPEEDUP_TASK": 37.5713,
+    "SPEEDUP_AVX2": 3.4643,
+    "SPEEDUP_MULTICORE": 14.3161
+  },
+  {
+    "mode": "best",
+    "NUM_THREADS": 24.0,
+    "TIME_SERIAL_MS": 584.2747,
+    "TIME_ISPC_MS": 242.541,
+    "TIME_TASK_MS": 19.0492,
+    "TIME_AVX2_MS": 153.771,
+    "SPEEDUP_ISPC": 2.409,
+    "SPEEDUP_TASK": 30.6719,
+    "SPEEDUP_AVX2": 3.7996,
+    "SPEEDUP_MULTICORE": 12.7323
+  },
+  {
+    "mode": "worst",
+    "NUM_THREADS": 24.0,
+    "TIME_SERIAL_MS": 295.142,
+    "TIME_ISPC_MS": 232.2071,
+    "TIME_TASK_MS": 24.3255,
+    "TIME_AVX2_MS": 147.1067,
+    "SPEEDUP_ISPC": 1.271,
+    "SPEEDUP_TASK": 12.133,
+    "SPEEDUP_AVX2": 2.0063,
+    "SPEEDUP_MULTICORE": 9.5458
+  }
+]
